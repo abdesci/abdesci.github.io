@@ -3315,3 +3315,11 @@ body.cursor-on .cursor-coords{
   .split-hero .visual{ flex:none; }
   .trust-strip{ justify-content:center; }
 }
+
+/* Marges sur les côtés de l'accueil */
+#main:not(.container) > .section,
+#main:not(.container) > .stats-row{
+  width:calc(100% - 36px);
+  margin-left:auto;
+  margin-right:auto;
+}
