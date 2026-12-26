@@ -3,264 +3,159 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Siaci Abdennour — Développeur Java</title>
-<meta name="description" content="Portfolio de Siaci Abdennour, développeur Java (Java, HTML, CSS, SQL) en évolution vers le back-end. Ouvert aux stages, alternances et postes junior.">
-<meta name="theme-color" content="#0a0a0b">
+<title>Abdennour Siaci, développeur Java junior</title>
+<meta name="description" content="Portfolio d'Abdennour Siaci, développeur Java junior à Marseille : projets Java, compétences et parcours. Cherche un CDI ou un CDD.">
+<meta name="theme-color" content="#a5161b">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="canonical" href="https://abdesci.github.io/">
-
-<!-- Open Graph -->
+<link rel="alternate" hreflang="fr" href="https://abdesci.github.io/">
+<link rel="alternate" hreflang="en" href="https://abdesci.github.io/en/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Siaci Abdennour — Développeur Java">
-<meta property="og:description" content="Portfolio de Siaci Abdennour, développeur Java en évolution vers le back-end.">
+<meta property="og:title" content="Abdennour Siaci, développeur Java junior">
+<meta property="og:description" content="Projets Java, compétences et parcours.">
 <meta property="og:url" content="https://abdesci.github.io/">
-<meta property="og:locale" content="fr_FR">
-
+<meta property="og:image" content="https://abdesci.github.io/portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<a class="skip" href="#main">Aller au contenu</a>
 
-<a class="skip-link" href="#main">Aller au contenu</a>
-
-<!-- NAVBAR -->
-<nav class="nav" aria-label="Navigation principale">
-  <div class="nav-links">
-    <a href="index.html" aria-current="page">Accueil</a>
-    <a href="experiences.html">Expériences</a>
-    <a href="formations.html">Formations</a>
-    <a href="competences.html">Compétences</a>
-    <a href="projets.html">Projets</a>
-    <a href="contact.html">Contact</a>
+<header class="hero">
+  <nav aria-label="Navigation principale">
+    <a href="#code">Code</a>
+    <a href="#projets">Projets</a>
+    <a href="#competences">Compétences</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+    <a class="lang" href="en/" lang="en">English</a>
+  </nav>
+  <div class="hero-in">
+    <div class="intro">
+      <h1>Abdennour<br>Siaci</h1>
+      <p class="role">Développeur Java junior à Marseille</p>
+      <p>J'apprends Java en autodidacte depuis janvier 2026, un projet après l'autre. Je prépare la certification Oracle Java SE 25 et je cherche mon premier poste, en CDI ou en CDD.</p>
+      <p class="cta"><a class="btn" href="#projets">Voir mes projets</a> <a class="btn line" href="cv.pdf">Lire mon CV</a></p>
+    </div>
+    <img src="portrait.jpg" width="540" height="584" alt="Portrait d'Abdennour Siaci">
   </div>
-  <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-  <div class="lang-switch">
-    <span class="active">FR</span>
-    <a href="en/index.html">EN</a>
-  </div>
-</nav>
+</header>
 
 <main id="main">
+<section class="dark" id="code">
+  <h2>Une boucle, trois voitures</h2>
+  <p class="lead">Le parking contient trois objets différents. La boucle appelle la même méthode sur chacun, et Java choisit la bonne version. Cliquez sur une voiture pour voir laquelle.</p>
+  <div class="cars" role="group" aria-label="Voitures du parking">
+    <button type="button" data-k="0" aria-pressed="false"><svg viewBox="0 0 200 80" aria-hidden="true"><path d="M14 58V44q0-8 10-10l24-4 20-18q4-4 12-4h42q10 0 16 7l14 16 20 4q12 3 12 13v10z" fill="#f3e9e4"/><path d="M62 30l14-13q2-2 7-2h16v15zM106 15h14q6 0 10 5l9 10h-33z" fill="#2a1a1c"/><path d="M14 50h170v8H14z" fill="#c9b8b1"/><g fill="#0c0607"><circle cx="50" cy="59" r="14"/><circle cx="148" cy="59" r="14"/></g><g fill="#c9b8b1"><circle cx="50" cy="59" r="6"/><circle cx="148" cy="59" r="6"/></g></svg><b>Clio</b><span>Voiture</span></button>
+    <button type="button" data-k="1" aria-pressed="true"><svg viewBox="0 0 200 80" aria-hidden="true"><path d="M10 56V46q2-9 16-12l26-5q28-19 54-19 28 0 50 20l22 5q12 4 12 13v8z" fill="#e5373c"/><path d="M64 29q20-13 38-13v13zM108 16q20 1 34 13h-34z" fill="#2a0c0e"/><path d="M10 50h180v7H10z" fill="#a5161b"/><g fill="#0c0607"><circle cx="48" cy="58" r="14"/><circle cx="154" cy="58" r="14"/></g><g fill="#f3e9e4"><circle cx="48" cy="58" r="6"/><circle cx="154" cy="58" r="6"/></g></svg><b>Tesla</b><span>Voiture<wbr>Electrique</span></button>
+    <button type="button" data-k="2" aria-pressed="false"><svg viewBox="0 0 200 80" aria-hidden="true"><path d="M8 58V48q4-8 20-11l34-6q22-15 46-15 32 0 60 18l14 4q10 4 10 12v8z" fill="#ffc531"/><path d="M76 32q14-10 30-10v10zM112 22q18 1 34 10h-34z" fill="#33230a"/><path d="M8 51h184v7H8z" fill="#c98f10"/><g fill="#0c0607"><circle cx="46" cy="59" r="14"/><circle cx="156" cy="59" r="14"/></g><g fill="#f3e9e4"><circle cx="46" cy="59" r="6"/><circle cx="156" cy="59" r="6"/></g></svg><b>Porsche</b><span>Voiture<wbr>Sport</span></button>
+  </div>
+  <div class="panes">
+    <figure><figcaption>Main.java</figcaption><pre><code>Voiture[] parking = {
+    <b>new</b> Voiture(<i>"Clio"</i>, 50),
+    <b>new</b> VoitureElectrique(<i>"Tesla"</i>, 90, 500),
+    <b>new</b> VoitureSport(<i>"Porsche"</i>, 130, 450)
+};
 
-<!-- HERO -->
-<div class="split-hero">
-  <div class="visual">
-    <div class="avatar-wrap">
-      <img src="photo.jpg" alt="Photo de Siaci Abdennour" onerror="var p=this.parentElement; this.remove(); p.textContent='SA';">
-    </div>
+<b>for</b> (Voiture v : parking) {
+    System.out.println(v.decrire());
+}</code></pre></figure>
+    <figure><figcaption id="fname">VoitureElectrique.java</figcaption><pre aria-live="polite"><code id="method">@Override
+<b>public</b> String decrire() {
+    <b>return</b> <b>super</b>.decrire()
+        + <i>" (autonomie : "</i>
+        + autonomie + <i>" km)"</i>;
+}</code></pre></figure>
   </div>
-  <div class="content">
-    <span class="eyebrow hero-eyebrow">Développeur Java · Disponible</span>
-    <h1>Siaci <span class="accent-word">Abdennour</span></h1>
-    <p class="subtitle"><span data-typed="Développeur Java|Java · SQL · Web|Créateur de BINÔME"></span></p>
-    <p class="hero-tagline">Développeur Java autodidacte, je me forme à la programmation orientée objet en réalisant des projets concrets, avec des bases en SQL et en développement web. Le concept de mon projet phare, BINÔME, a déjà été testé auprès de vrais utilisateurs.</p>
-    <span class="badge-pill"><span class="dot"></span> Ouvert aux stages, alternances et postes junior</span>
-    <div class="cta-row">
-      <a href="#projets" class="btn">Voir mes projets</a>
-      <a href="cv.pdf" class="btn-outline">Télécharger le CV</a>
-    </div>
-    <div class="trust-strip">
-      <span>Java · SQL · HTML · CSS</span>
-      <span>BINÔME : concept validé sur le terrain</span>
-      <span>Disponible rapidement</span>
-    </div>
-  </div>
-  <a href="#stats" class="scroll-cue" aria-label="Défiler vers le bas">
-    <span>Découvrir</span>
-    <span class="arrow"></span>
-  </a>
-</div>
+  <figure class="console"><figcaption>Console</figcaption><pre><code id="out"><span>Clio roule à 50 km/h</span>
+<span class="on">Tesla roule à 90 km/h (autonomie : 500 km)</span>
+<span>Porsche roule à 130 km/h ( 450 ch)</span></code></pre></figure>
+</section>
 
-<!-- STATS -->
-<div class="stats-row reveal" id="stats">
-  <div class="stat">
-    <span class="num" data-count="4">0</span>
-    <span class="label">Langages pratiqués</span>
-  </div>
-  <div class="stat">
-    <span class="num" data-count="3">0</span>
-    <span class="label">Projets réalisés</span>
-  </div>
-  <div class="stat">
-    <span class="num" data-count="4">0</span>
-    <span class="label">Formations suivies</span>
-  </div>
-  <div class="stat">
-    <span class="num" data-count="3">0</span>
-    <span class="label">Ans d'expérience pro</span>
-  </div>
-</div>
-
-<!-- PROJETS -->
-<div class="section reveal" id="projets">
-  <span class="eyebrow">Réalisations</span>
-  <h2 class="section-heading">Projets réalisés</h2>
-  <p class="section-intro">Des projets que j'ai conçus et développés moi-même, de l'idée jusqu'au produit utilisable.</p>
-
-  <div class="case-study binome-block">
-    <div class="visual binome-shots">
-      <figure class="phone phone-side phone-left"><img src="images/binome/chat.webp" alt="Conversation entre deux partenaires d'entraînement" width="600" height="1298" loading="lazy"></figure>
-      <figure class="phone phone-main"><img src="images/binome/feed.webp" alt="Fil de BINÔME : une séance proposée à swiper" width="600" height="1298" loading="lazy"></figure>
-      <figure class="phone phone-side phone-right"><img src="images/binome/diete.webp" alt="Suivi diététique avec objectifs caloriques et macros" width="600" height="1298" loading="lazy"></figure>
-      <p class="shots-caption">Captures de l'application, avec des données de démonstration</p>
-    </div>
+<section class="light" id="projets">
+  <h2>Mes projets Java</h2>
+  <article>
     <div>
-      <span class="project-kicker">01 — Projet phare</span>
-      <div class="brand-row">
-        <svg class="brand-logo" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo BINÔME">
-          <circle cx="60" cy="60" r="58" fill="#0a0a0c"/>
-          <circle cx="60" cy="60" r="58" fill="none" stroke="#c6ff3b" stroke-width="2"/>
-          <circle cx="44" cy="60" r="28" fill="none" stroke="#c6ff3b" stroke-width="4"/>
-          <circle cx="76" cy="60" r="28" fill="none" stroke="#eaffb0" stroke-width="4"/>
-          <rect x="53" y="55" width="14" height="10" rx="2" fill="#c6ff3b"/>
-          <rect x="46" y="52" width="6" height="16" rx="2" fill="#c6ff3b"/>
-          <rect x="68" y="52" width="6" height="16" rx="2" fill="#c6ff3b"/>
-        </svg>
-        <h3 class="project-name">BINÔME</h3>
-      </div>
-      <span class="tagline">Application de mise en relation pour trouver un partenaire d'entraînement</span>
-      <p>Application que je conçois et développe seul&nbsp;: les utilisateurs swipent des séances plutôt que des profils, les niveaux sont calculés à partir des performances réelles, et les partenaires matchés échangent via une messagerie intégrée.</p>
-      <ul class="feature-list">
-        <li>Matching de séances par swipe</li>
-        <li>Profils avec performances, niveaux et disponibilités</li>
-        <li>Messagerie entre partenaires matchés</li>
-        <li>Module diète en freemium</li>
+      <h3>Garage</h3>
+      <p>Une application en console pour gérer un garage de voitures et de motos, avec un menu interactif. Je l'ai construite classe par classe pour comprendre à quoi sert chacune.</p>
+      <ul>
+        <li>Une interface et une classe abstraite communes à tous les véhicules</li>
+        <li>Un tableau de véhicules avec une capacité maximale</li>
+        <li>Un menu au clavier avec Scanner</li>
       </ul>
-      <div class="stat-chips">
-        <span class="chip">Concept testé sur le terrain</span>
-        <span class="chip">Retours utilisateurs positifs</span>
-        <span class="chip">Lancement via Fitness Park</span>
-      </div>
-      <p class="tech binome-stack"><span class="tech-label">Stack</span> HTML · CSS · JavaScript · Supabase (PostgreSQL, Auth, Storage, Edge Functions) · API Claude</p>
-      <span class="beta-badge"><span class="dot"></span> Beta bientôt disponible</span>
-      <p style="margin-top:18px;"><a href="projets.html#sous-le-capot" class="btn-outline">Voir l'architecture et le code</a></p>
     </div>
-  </div>
-
-  <div class="secondary-projects">
-    <div class="project">
-      <span class="project-kicker">02</span>
-      <svg class="project-visual" viewBox="0 0 384 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aperçu de la mosaïque de pixels du projet Page Blanche">
-      <rect x="0" y="0" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="24" y="0" width="22" height="22" rx="3" fill="#111113"/><rect x="48" y="0" width="22" height="22" rx="3" fill="#1b3478"/><rect x="72" y="0" width="22" height="22" rx="3" fill="#1b3478"/><rect x="96" y="0" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="120" y="0" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="144" y="0" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="168" y="0" width="22" height="22" rx="3" fill="#111113"/><rect x="192" y="0" width="22" height="22" rx="3" fill="#2f5fe0"/><rect x="216" y="0" width="22" height="22" rx="3" fill="#111113"/><rect x="240" y="0" width="22" height="22" rx="3" fill="#07070a"/><rect x="264" y="0" width="22" height="22" rx="3" fill="#2f5fe0"/><rect x="288" y="0" width="22" height="22" rx="3" fill="#111113"/><rect x="312" y="0" width="22" height="22" rx="3" fill="#07070a"/><rect x="336" y="0" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="360" y="0" width="22" height="22" rx="3" fill="#2f5fe0"/>
-      <rect x="0" y="24" width="22" height="22" rx="3" fill="#07070a"/><rect x="24" y="24" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="48" y="24" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="72" y="24" width="22" height="22" rx="3" fill="#111113"/><rect x="96" y="24" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="120" y="24" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="144" y="24" width="22" height="22" rx="3" fill="#1b3478"/><rect x="168" y="24" width="22" height="22" rx="3" fill="#07070a"/><rect x="192" y="24" width="22" height="22" rx="3" fill="#ffd3a8"/><rect x="216" y="24" width="22" height="22" rx="3" fill="#1b3478"/><rect x="240" y="24" width="22" height="22" rx="3" fill="#111113"/><rect x="264" y="24" width="22" height="22" rx="3" fill="#111113"/><rect x="288" y="24" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="312" y="24" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="336" y="24" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="360" y="24" width="22" height="22" rx="3" fill="#3d7bff"/>
-      <rect x="0" y="48" width="22" height="22" rx="3" fill="#2f5fe0"/><rect x="24" y="48" width="22" height="22" rx="3" fill="#ffd3a8"/><rect x="48" y="48" width="22" height="22" rx="3" fill="#2f5fe0"/><rect x="72" y="48" width="22" height="22" rx="3" fill="#2f5fe0"/><rect x="96" y="48" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="120" y="48" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="144" y="48" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="168" y="48" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="192" y="48" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="216" y="48" width="22" height="22" rx="3" fill="#111113"/><rect x="240" y="48" width="22" height="22" rx="3" fill="#1b3478"/><rect x="264" y="48" width="22" height="22" rx="3" fill="#1b3478"/><rect x="288" y="48" width="22" height="22" rx="3" fill="#111113"/><rect x="312" y="48" width="22" height="22" rx="3" fill="#1b3478"/><rect x="336" y="48" width="22" height="22" rx="3" fill="#111113"/><rect x="360" y="48" width="22" height="22" rx="3" fill="#1b3478"/>
-      <rect x="0" y="72" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="24" y="72" width="22" height="22" rx="3" fill="#1b3478"/><rect x="48" y="72" width="22" height="22" rx="3" fill="#1b3478"/><rect x="72" y="72" width="22" height="22" rx="3" fill="#07070a"/><rect x="96" y="72" width="22" height="22" rx="3" fill="#1b3478"/><rect x="120" y="72" width="22" height="22" rx="3" fill="#ffd3a8"/><rect x="144" y="72" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="168" y="72" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="192" y="72" width="22" height="22" rx="3" fill="#07070a"/><rect x="216" y="72" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="240" y="72" width="22" height="22" rx="3" fill="#07070a"/><rect x="264" y="72" width="22" height="22" rx="3" fill="#2f5fe0"/><rect x="288" y="72" width="22" height="22" rx="3" fill="#ffd3a8"/><rect x="312" y="72" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="336" y="72" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="360" y="72" width="22" height="22" rx="3" fill="#3d7bff"/>
-      <rect x="0" y="96" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="24" y="96" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="48" y="96" width="22" height="22" rx="3" fill="#1b3478"/><rect x="72" y="96" width="22" height="22" rx="3" fill="#111113"/><rect x="96" y="96" width="22" height="22" rx="3" fill="#1b3478"/><rect x="120" y="96" width="22" height="22" rx="3" fill="#1b3478"/><rect x="144" y="96" width="22" height="22" rx="3" fill="#07070a"/><rect x="168" y="96" width="22" height="22" rx="3" fill="#ffd3a8"/><rect x="192" y="96" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="216" y="96" width="22" height="22" rx="3" fill="#1b3478"/><rect x="240" y="96" width="22" height="22" rx="3" fill="#3d7bff"/><rect x="264" y="96" width="22" height="22" rx="3" fill="#2f5fe0"/><rect x="288" y="96" width="22" height="22" rx="3" fill="#ff8a1f"/><rect x="312" y="96" width="22" height="22" rx="3" fill="#2f5fe0"/><rect x="336" y="96" width="22" height="22" rx="3" fill="#1b3478"/><rect x="360" y="96" width="22" height="22" rx="3" fill="#1b3478"/>
-    </svg>
-      <h3 class="project-name">Page Blanche</h3>
-      <p>Plateforme web interactive où les utilisateurs achètent des pixels pour composer une œuvre collective, avec des interactions en temps réel.</p>
-      <p class="tech"><span class="tech-label">Stack</span> HTML · CSS · JavaScript · React</p>
-      <span class="badge">En développement</span>
+    <div class="tree" role="img" aria-label="Garage contient des Vehicule. Vehicule implémente Demarrable. Voiture et Moto héritent de Vehicule.">
+      <span class="n i">Demarrable<small>interface</small></span>
+      <span class="v"></span>
+      <span class="n a">Vehicule<small>classe abstraite</small></span>
+      <span class="fork"></span>
+      <span class="two"><span class="n">Voiture</span><span class="n">Moto</span></span>
     </div>
-    <div class="project">
-      <span class="project-kicker">03</span>
-      <div class="code-visual" aria-hidden="true">
-        <span><i>public class</i> Main {</span>
-        <span>&nbsp;&nbsp;<i>public static void</i> main(String[] args) {</span>
-        <span>&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<b>"Hello, Hyperskill"</b>);</span>
-        <span>&nbsp;&nbsp;}</span>
-        <span>}</span>
-      </div>
-      <h3 class="project-name">Exercices Java &amp; SQL</h3>
-      <p>Série de projets réalisés sur la plateforme Hyperskill pour consolider la programmation orientée objet, l'algorithmique et les requêtes SQL.</p>
-      <p class="tech"><span class="tech-label">Stack</span> Java · SQL · Algorithmique</p>
-      <span class="badge">Formation continue</span>
-    </div>
-  </div>
-
-  <p style="text-align:center; margin-top:28px;">
-    <a href="projets.html" class="btn-outline">Voir le détail des projets</a>
-  </p>
-</div>
-
-<!-- STACK -->
-<div class="section reveal">
-  <span class="eyebrow">Stack technique</span>
-  <div class="lang-grid">
-    <div class="lang-card" style="--fill:55%">
-      <div class="lang-top"><span class="lang-name">Java</span><span class="lang-level">Intermédiaire</span></div>
-      <div class="lang-bar"><div class="lang-bar-fill"></div></div>
-    </div>
-    <div class="lang-card" style="--fill:30%">
-      <div class="lang-top"><span class="lang-name">SQL</span><span class="lang-level">Bases</span></div>
-      <div class="lang-bar"><div class="lang-bar-fill"></div></div>
-    </div>
-    <div class="lang-card" style="--fill:75%">
-      <div class="lang-top"><span class="lang-name">HTML</span><span class="lang-level">Intermédiaire</span></div>
-      <div class="lang-bar"><div class="lang-bar-fill"></div></div>
-    </div>
-    <div class="lang-card" style="--fill:65%">
-      <div class="lang-top"><span class="lang-name">CSS</span><span class="lang-level">Intermédiaire</span></div>
-      <div class="lang-bar"><div class="lang-bar-fill"></div></div>
-    </div>
-  </div>
-  <div class="ai-tools-tag">
+  </article>
+  <article>
     <div>
-      <strong>Outils</strong>
-      <span>GitHub, GitHub Copilot, ChatGPT et Claude au quotidien pour concevoir, déboguer et apprendre plus vite. Suite Microsoft Office.</span>
+      <h3>Personnages RPG</h3>
+      <p>On crée ses personnages, on choisit leur classe, et le programme les enregistre dans un fichier. C'est le projet où j'ai réuni le plus de notions.</p>
+      <ul>
+        <li>Guerrier et Mage héritent de Personnage</li>
+        <li>Des enums pour la classe et l'état du personnage</li>
+        <li>Une sauvegarde sur disque avec Java NIO</li>
+      </ul>
+      <p class="note">En cours</p>
     </div>
-  </div>
-  <p style="text-align:center; margin-top:22px;">
-    <a href="competences.html" class="btn-outline">Voir le détail des compétences</a>
-  </p>
-</div>
-
-<!-- PROFIL -->
-<div class="section reveal">
-  <span class="eyebrow">Profil</span>
-  <div class="card">
-    <h2>Ce que j'apporte à une équipe</h2>
-    <p>Développeur Java autodidacte, je me suis formé en construisant de vrais projets plutôt qu'en accumulant les tutoriels. Je me concentre sur un socle ciblé — Java, SQL, HTML et CSS — et je me spécialise dans le back-end Java. En parallèle, je suis commercial chez Fitness Park depuis 2023, où j'ai appris à écouter les clients et à gérer les priorités et les imprévus.</p>
-    <div class="about-highlights">
-      <div class="highlight-item">
-        <span class="hicon">01</span>
-        <strong>Autodidacte</strong>
-        <span>Tout ce que je sais en développement, je l'ai appris seul, projet après projet.</span>
-      </div>
-      <div class="highlight-item">
-        <span class="hicon">02</span>
-        <strong>Orienté produit</strong>
-        <span>Avec BINÔME, je pilote un produit de bout en bout&nbsp;: idée, maquettes, développement et tests utilisateurs.</span>
-      </div>
-      <div class="highlight-item">
-        <span class="hicon">03</span>
-        <strong>Sang-froid</strong>
-        <span>Habitué à gérer la pression et les imprévus en situation réelle, au quotidien.</span>
-      </div>
+    <div class="tree" role="img" aria-label="Guerrier et Mage héritent de Personnage, qui utilise deux enums : ClassePersonnage et EtatPersonnage.">
+      <span class="two"><span class="n i">ClassePersonnage<small>enum</small></span><span class="n i">EtatPersonnage<small>enum</small></span></span>
+      <span class="fork up"></span>
+      <span class="n a">Personnage<small>classe abstraite</small></span>
+      <span class="fork"></span>
+      <span class="two"><span class="n">Guerrier</span><span class="n">Mage</span></span>
     </div>
-    <p class="about-objective">Mon objectif&nbsp;: rejoindre une équipe exigeante et bienveillante pour progresser vers le développement back-end Java, en stage, alternance ou poste junior.</p>
-    <p class="about-hobbies">En dehors du code&nbsp;: musculation, randonnée, escalade et voyages.</p>
-  </div>
-</div>
+  </article>
+  <p class="aside">À côté de Java, je développe aussi <b>BINÔME</b>, une application web pour trouver un partenaire d'entraînement. Le concept a été testé auprès de vrais utilisateurs.</p>
+</section>
 
-<!-- CTA FINALE -->
-<div class="section reveal">
-  <div class="closing-cta">
-    <h2>Travaillons ensemble</h2>
-    <p>Stage, alternance ou poste junior&nbsp;: je suis disponible rapidement et prêt à apporter à votre équipe la même rigueur que sur BINÔME.</p>
-    <div class="cta-row">
-      <a href="contact.html" class="btn">Me contacter</a>
-      <a href="cv.pdf" class="btn-outline">Télécharger le CV</a>
-    </div>
+<section class="yellow" id="competences">
+  <h2>Ce que je sais faire en Java</h2>
+  <div class="cols">
+    <div><h3>Je pratique</h3><ul>
+      <li>Classes, héritage, interfaces, polymorphisme</li>
+      <li>Enums et exceptions personnalisées</li>
+      <li>Listes et tableaux</li>
+      <li>Lecture et écriture de fichiers (IO et NIO)</li>
+    </ul></div>
+    <div><h3>J'apprends en ce moment</h3><ul>
+      <li>Lambdas et Streams</li>
+      <li>Génériques et collections avancées</li>
+      <li>Programme de la certification Oracle Java SE 25</li>
+    </ul></div>
+    <div><h3>Ensuite</h3><ul>
+      <li>Spring Boot</li>
+      <li>SQL, au-delà des bases que j'ai déjà</li>
+      <li>Une API complète avec sa base de données</li>
+    </ul></div>
   </div>
-</div>
+</section>
 
+<section class="light" id="parcours">
+  <h2>Mon parcours</h2>
+  <ol class="path">
+    <li><b>Depuis 2026</b><div><h3>Formation Java en autodidacte</h3><p>Hyperskill, exercices et projets personnels, en parallèle de mon travail.</p></div></li>
+    <li><b>Depuis 2023</b><div><h3>Commercial chez Fitness Park, en CDI</h3><p>Conseil et suivi des adhérents, abonnements, encaissements et stocks. J'y ai appris à écouter un besoin avant de proposer une solution.</p></div></li>
+    <li><b>2022 – 2024</b><div><h3>BTS Support à l'action managériale</h3><p>Diplôme obtenu.</p></div></li>
+    <li><b>2021 – 2022</b><div><h3>BUT Informatique, Aix-en-Provence</h3><p>Première année : bases du développement, SQL, Python et réseaux.</p></div></li>
+    <li><b>2021</b><div><h3>Bac STI2D</h3><p>Mention assez bien.</p></div></li>
+  </ol>
+  <p class="aside">Français langue maternelle, anglais courant. Permis B (boîte automatique).</p>
+</section>
 </main>
 
-<footer class="site-footer">
-  <div class="footer-links">
-    <a href="https://github.com/abdesci" target="_blank" rel="noopener">GitHub</a>
-    <a href="mailto:nourabdel345@gmail.com">Email</a>
-    <a href="contact.html">Contact</a>
-  </div>
-  <p>&copy; <span id="year"></span> Siaci Abdennour</p>
+<footer class="end" id="contact">
+  <h2>Une place pour un junior motivé&nbsp;?</h2>
+  <p class="lead">Je cherche un poste de développeur Java, en CDI ou en CDD, à Marseille. Écrivez-moi, je vous réponds rapidement.</p>
+  <p class="cta"><a class="btn" href="mailto:nourabdel345@gmail.com">nourabdel345@gmail.com</a> <a class="btn line" href="cv.pdf">Lire mon CV</a> <a class="btn line" href="https://github.com/abdesci">GitHub</a></p>
 </footer>
-
 <script src="script.js"></script>
-<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
