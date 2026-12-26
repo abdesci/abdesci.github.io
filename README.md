@@ -1,6 +1,6 @@
 # Portfolio — Siaci Abdennour
 
-Site personnel présentant mon parcours de développeur Java en évolution vers un profil fullstack (Java, SQL, React).
+Site personnel présentant mon parcours de développeur Java en évolution vers le back-end (Java, SQL).
 
 🔗 **Site en ligne :** [abdesci.github.io](https://abdesci.github.io/)
 
