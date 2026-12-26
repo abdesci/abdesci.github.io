@@ -3283,3 +3283,38 @@ body.cursor-on .cursor-coords{
   .hero-photo::before,
   .photo-banner img{ animation:none; }
 }
+
+/* Réglages sur les photos */
+.split-hero h1 .accent-word{
+  color:transparent;
+  background:linear-gradient(95deg,#fff 10%,#ffb670 60%,var(--accent));
+  -webkit-background-clip:text;
+  background-clip:text;
+  opacity:1;
+}
+
+.split-hero .hero-tagline{ color:#e2e2e6; }
+.hero-photo::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:radial-gradient(ellipse at 68% 50%, rgba(10,10,11,0.6), transparent 55%);
+}
+
+#demo,
+#projets{
+  max-width:1180px;
+  scroll-margin-top:60px;
+}
+
+.java-project .feature-list{
+  padding-left:0;
+  list-style:none;
+  opacity:1;
+  color:#c9c9cf;
+}
+
+.java-project .feature-list li::before{
+  content:'— ';
+  color:var(--accent);
+}
