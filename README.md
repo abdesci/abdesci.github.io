@@ -32,6 +32,5 @@ puis ouvrir `http://localhost:8000`.
 
 ## À faire
 
-- [ ] Ajouter `photo.jpg` (photo de profil, format carré recommandé)
-- [ ] Ajouter `cv.pdf` (CV téléchargeable)
 - [ ] Ajouter le lien LinkedIn dans `contact.html` une fois disponible
+- [ ] Ajouter mes projets Java à la page Projets
