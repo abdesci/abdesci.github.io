@@ -3,57 +3,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abdennour Siaci, junior Java developer</title>
-<meta name="description" content="Portfolio of Abdennour Siaci, junior Java developer in Marseille: Java projects, skills and background. Looking for a permanent or fixed-term role.">
-<meta name="theme-color" content="#a5161b">
+<title>Siaci Abdennour — Java Developer</title>
+<meta name="description" content="Portfolio of Siaci Abdennour, Java developer (Java, HTML, CSS, SQL) moving towards back-end development. Open to junior roles, permanent or fixed-term.">
+<meta name="theme-color" content="#0a0a0b">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-<link rel="canonical" href="https://abdesci.github.io/en/">
-<link rel="alternate" hreflang="fr" href="https://abdesci.github.io/">
-<link rel="alternate" hreflang="en" href="https://abdesci.github.io/en/">
+<link rel="canonical" href="https://abdesci.github.io/en/index.html">
+
+<!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Abdennour Siaci, junior Java developer">
-<meta property="og:description" content="Java projects, skills and background.">
-<meta property="og:url" content="https://abdesci.github.io/en/">
-<meta property="og:image" content="https://abdesci.github.io/portrait.jpg">
+<meta property="og:title" content="Siaci Abdennour — Java Developer">
+<meta property="og:description" content="Portfolio of Siaci Abdennour, Java developer moving towards back-end development.">
+<meta property="og:url" content="https://abdesci.github.io/en/index.html">
+<meta property="og:locale" content="en_US">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
 
-<header class="hero">
-  <nav aria-label="Main navigation">
-    <a href="#code">Code</a>
-    <a href="#projets">Projects</a>
-    <a href="#competences">Skills</a>
-    <a href="#parcours">Background</a>
-    <a href="#contact">Contact</a>
-    <a class="lang" href="../" lang="fr">Français</a>
-  </nav>
-  <div class="hero-in">
-    <div class="intro">
-      <h1>Abdennour<br>Siaci</h1>
-      <p class="role">Junior Java developer in Marseille</p>
-      <p>I've been teaching myself Java since January 2026, one project after another. I'm preparing for the Oracle Java SE 25 certification and looking for my first role, permanent or fixed-term.</p>
-      <p class="cta"><a class="btn" href="#projets">See my projects</a> <a class="btn line" href="../cv.pdf">Read my CV (French)</a></p>
-    </div>
-    <img src="../portrait.jpg" width="540" height="584" alt="Portrait of Abdennour Siaci">
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- NAVBAR -->
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-links">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="experiences.html">Experience</a>
+    <a href="formations.html">Education</a>
+    <a href="competences.html">Skills</a>
+    <a href="projets.html">Projects</a>
+    <a href="contact.html">Contact</a>
   </div>
-</header>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <div class="lang-switch">
+    <a href="../index.html">FR</a>
+    <span class="active">EN</span>
+  </div>
+</nav>
 
 <main id="main">
-<section class="dark" id="code">
-  <h2>One loop, three cars</h2>
-  <p class="lead">The car park holds three different objects. The loop calls the same method on each one, and Java picks the right version. Click a car to see which.</p>
-  <div class="cars" role="group" aria-label="Cars in the car park">
-    <button type="button" data-k="0" aria-pressed="false"><svg viewBox="0 0 200 80" aria-hidden="true"><path d="M14 58V44q0-8 10-10l24-4 20-18q4-4 12-4h42q10 0 16 7l14 16 20 4q12 3 12 13v10z" fill="#f3e9e4"/><path d="M62 30l14-13q2-2 7-2h16v15zM106 15h14q6 0 10 5l9 10h-33z" fill="#2a1a1c"/><path d="M14 50h170v8H14z" fill="#c9b8b1"/><g fill="#0c0607"><circle cx="50" cy="59" r="14"/><circle cx="148" cy="59" r="14"/></g><g fill="#c9b8b1"><circle cx="50" cy="59" r="6"/><circle cx="148" cy="59" r="6"/></g></svg><b>Clio</b><span>Voiture</span></button>
-    <button type="button" data-k="1" aria-pressed="true"><svg viewBox="0 0 200 80" aria-hidden="true"><path d="M10 56V46q2-9 16-12l26-5q28-19 54-19 28 0 50 20l22 5q12 4 12 13v8z" fill="#e5373c"/><path d="M64 29q20-13 38-13v13zM108 16q20 1 34 13h-34z" fill="#2a0c0e"/><path d="M10 50h180v7H10z" fill="#a5161b"/><g fill="#0c0607"><circle cx="48" cy="58" r="14"/><circle cx="154" cy="58" r="14"/></g><g fill="#f3e9e4"><circle cx="48" cy="58" r="6"/><circle cx="154" cy="58" r="6"/></g></svg><b>Tesla</b><span>Voiture<wbr>Electrique</span></button>
-    <button type="button" data-k="2" aria-pressed="false"><svg viewBox="0 0 200 80" aria-hidden="true"><path d="M8 58V48q4-8 20-11l34-6q22-15 46-15 32 0 60 18l14 4q10 4 10 12v8z" fill="#ffc531"/><path d="M76 32q14-10 30-10v10zM112 22q18 1 34 10h-34z" fill="#33230a"/><path d="M8 51h184v7H8z" fill="#c98f10"/><g fill="#0c0607"><circle cx="46" cy="59" r="14"/><circle cx="156" cy="59" r="14"/></g><g fill="#f3e9e4"><circle cx="46" cy="59" r="6"/><circle cx="156" cy="59" r="6"/></g></svg><b>Porsche</b><span>Voiture<wbr>Sport</span></button>
+
+<!-- HERO -->
+<div class="split-hero">
+  <div class="hero-photo" aria-hidden="true"></div>
+  <div class="visual">
+    <div class="avatar-wrap">
+      <img src="../photo.jpg" alt="Photo of Siaci Abdennour" onerror="var p=this.parentElement; this.remove(); p.textContent='SA';">
+    </div>
   </div>
-  <div class="panes">
-    <figure><figcaption>Main.java</figcaption><pre><code>Voiture[] parking = {
+  <div class="content">
+    <span class="eyebrow hero-eyebrow">Java Developer · Available</span>
+    <h1>Siaci <span class="accent-word">Abdennour</span></h1>
+    <p class="subtitle"><span data-typed="Junior Java developer|Preparing for Oracle Java SE 25|Based in Marseille"></span></p>
+    <p class="hero-tagline">I have been teaching myself Java since January 2026, one project after another. I'm preparing for the Oracle Java SE 25 certification and looking for my first role.</p>
+    <span class="badge-pill"><span class="dot"></span> Open to junior roles, permanent or fixed-term</span>
+    <div class="cta-row">
+      <a href="#projets" class="btn">View my projects</a>
+      <a href="../cv.pdf" class="btn-outline">Download my CV</a>
+    </div>
+    <div class="trust-strip">
+      <span>Java first</span>
+      <span>Fluent English</span>
+      <span>Permanent or fixed-term</span>
+    </div>
+  </div>
+  <a href="#stats" class="scroll-cue" aria-label="Scroll down">
+    <span>Discover</span>
+    <span class="arrow"></span>
+  </a>
+</div>
+
+<!-- STATS -->
+<div class="stats-row reveal" id="stats">
+  <div class="stat">
+    <span class="num" data-count="4">0</span>
+    <span class="label">Languages used</span>
+  </div>
+  <div class="stat">
+    <span class="num" data-count="3">0</span>
+    <span class="label">Projects completed</span>
+  </div>
+  <div class="stat">
+    <span class="num" data-count="4">0</span>
+    <span class="label">Courses completed</span>
+  </div>
+  <div class="stat">
+    <span class="num" data-count="3">0</span>
+    <span class="label">Years of professional experience</span>
+  </div>
+</div>
+
+<!-- DEMO JAVA -->
+<div class="section reveal" id="demo">
+  <span class="eyebrow">Java demo</span>
+  <h2 class="section-heading">One loop, three cars</h2>
+  <p class="section-intro">The loop calls the same method on every car, and Java picks the right version. Click a car to see which.</p>
+  <div class="cars" role="group" aria-label="Cars">
+    <button type="button" class="car" aria-pressed="false"><img src="https://images.unsplash.com/photo-1666335009171-3ddc17937d6d?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=560" srcset="https://images.unsplash.com/photo-1666335009171-3ddc17937d6d?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=280 400w, https://images.unsplash.com/photo-1666335009171-3ddc17937d6d?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=560 800w" sizes="(max-width:820px) 92vw, 400px" alt="Renault Clio" loading="lazy" width="800" height="560"><span class="car-name"><b>Clio</b><small>Voiture</small></span></button>
+    <button type="button" class="car" aria-pressed="true"><img src="https://images.unsplash.com/photo-1561580125-028ee3bd62eb?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=560" srcset="https://images.unsplash.com/photo-1561580125-028ee3bd62eb?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=280 400w, https://images.unsplash.com/photo-1561580125-028ee3bd62eb?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=560 800w" sizes="(max-width:820px) 92vw, 400px" alt="Tesla Model 3" loading="lazy" width="800" height="560"><span class="car-name"><b>Tesla</b><small>Voiture<wbr>Electrique</small></span></button>
+    <button type="button" class="car" aria-pressed="false"><img src="https://images.unsplash.com/photo-1687815529363-846223d93c55?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=560" srcset="https://images.unsplash.com/photo-1687815529363-846223d93c55?auto=format&amp;fit=crop&amp;q=75&amp;w=400&amp;h=280 400w, https://images.unsplash.com/photo-1687815529363-846223d93c55?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=560 800w" sizes="(max-width:820px) 92vw, 400px" alt="Porsche 911 GT3 RS" loading="lazy" width="800" height="560"><span class="car-name"><b>Porsche</b><small>Voiture<wbr>Sport</small></span></button>
+  </div>
+  <div class="ide">
+    <div class="ide-pane"><span class="ide-file">Main.java</span><pre><code>Voiture[] parking = {
     <b>new</b> Voiture(<i>"Clio"</i>, 50),
     <b>new</b> VoitureElectrique(<i>"Tesla"</i>, 90, 500),
     <b>new</b> VoitureSport(<i>"Porsche"</i>, 130, 450)
@@ -61,101 +115,156 @@
 
 <b>for</b> (Voiture v : parking) {
     System.out.println(v.decrire());
-}</code></pre></figure>
-    <figure><figcaption id="fname">VoitureElectrique.java</figcaption><pre aria-live="polite"><code id="method">@Override
+}</code></pre></div>
+    <div class="ide-pane" aria-live="polite"><span class="ide-file"></span>
+      <pre data-file="Voiture.java" hidden><code><b>public</b> String decrire() {
+    <b>return</b> marque + <i>" roule à "</i>
+        + vitesse + <i>" km/h"</i>;
+}</code></pre>
+      <pre data-file="VoitureElectrique.java"><code>@Override
 <b>public</b> String decrire() {
     <b>return</b> <b>super</b>.decrire()
         + <i>" (autonomie : "</i>
         + autonomie + <i>" km)"</i>;
-}</code></pre></figure>
-  </div>
-  <figure class="console"><figcaption>Console</figcaption><pre><code id="out"><span>Clio roule à 50 km/h</span>
+}</code></pre>
+      <pre data-file="VoitureSport.java" hidden><code>@Override
+<b>public</b> String decrire() {
+    <b>return</b> <b>super</b>.decrire()
+        + <i>" ( "</i> + chevaux + <i>" ch)"</i>;
+}</code></pre>
+    </div>
+    <div class="ide-out"><span class="ide-file">Console</span><pre><code><span>Clio roule à 50 km/h</span>
 <span class="on">Tesla roule à 90 km/h (autonomie : 500 km)</span>
-<span>Porsche roule à 130 km/h ( 450 ch)</span></code></pre></figure>
-</section>
-
-<section class="light" id="projets">
-  <h2>My Java projects</h2>
-  <article>
-    <div>
-      <h3>Garage</h3>
-      <p>A console application to manage a garage of cars and motorbikes, with an interactive menu. I built it class by class to understand what each one is for.</p>
-      <ul>
-        <li>An interface and an abstract class shared by all vehicles</li>
-        <li>An array of vehicles with a maximum capacity</li>
-        <li>A keyboard menu using Scanner</li>
-      </ul>
-    </div>
-    <div class="tree" role="img" aria-label="Garage holds Vehicule objects. Vehicule implements Demarrable. Voiture and Moto extend Vehicule.">
-      <span class="n i">Demarrable<small>interface</small></span>
-      <span class="v"></span>
-      <span class="n a">Vehicule<small>abstract class</small></span>
-      <span class="fork"></span>
-      <span class="two"><span class="n">Voiture</span><span class="n">Moto</span></span>
-    </div>
-  </article>
-  <article>
-    <div>
-      <h3>RPG characters</h3>
-      <p>You create characters, choose their class, and the program saves them to a file. It's the project where I combined the most concepts.</p>
-      <ul>
-        <li>Guerrier (warrior) and Mage extend Personnage</li>
-        <li>Enums for the character's class and state</li>
-        <li>Saving to disk with Java NIO</li>
-      </ul>
-      <p class="note">In progress</p>
-    </div>
-    <div class="tree" role="img" aria-label="Guerrier and Mage extend Personnage, which uses two enums: ClassePersonnage and EtatPersonnage.">
-      <span class="two"><span class="n i">ClassePersonnage<small>enum</small></span><span class="n i">EtatPersonnage<small>enum</small></span></span>
-      <span class="fork up"></span>
-      <span class="n a">Personnage<small>abstract class</small></span>
-      <span class="fork"></span>
-      <span class="two"><span class="n">Guerrier</span><span class="n">Mage</span></span>
-    </div>
-  </article>
-  <p class="aside">Alongside Java, I'm also building <b>BINÔME</b>, a web app for finding a training partner. The concept has been tested with real users.</p>
-</section>
-
-<section class="yellow" id="competences">
-  <h2>What I can do in Java</h2>
-  <div class="cols">
-    <div><h3>I use</h3><ul>
-      <li>Classes, inheritance, interfaces, polymorphism</li>
-      <li>Enums and custom exceptions</li>
-      <li>Lists and arrays</li>
-      <li>Reading and writing files (IO and NIO)</li>
-    </ul></div>
-    <div><h3>I'm learning now</h3><ul>
-      <li>Lambdas and Streams</li>
-      <li>Generics and advanced collections</li>
-      <li>Oracle Java SE 25 certification syllabus</li>
-    </ul></div>
-    <div><h3>Next</h3><ul>
-      <li>Spring Boot</li>
-      <li>SQL, beyond the basics I already have</li>
-      <li>A complete API with its database</li>
-    </ul></div>
+<span>Porsche roule à 130 km/h ( 450 ch)</span></code></pre></div>
   </div>
-</section>
+</div>
 
-<section class="light" id="parcours">
-  <h2>My background</h2>
-  <ol class="path">
-    <li><b>Since 2026</b><div><h3>Self-taught Java</h3><p>Hyperskill, exercises and personal projects, alongside my job.</p></div></li>
-    <li><b>Since 2023</b><div><h3>Sales advisor at Fitness Park, permanent contract</h3><p>Advising and supporting members, memberships, payments and stock. It taught me to listen to a need before suggesting a solution.</p></div></li>
-    <li><b>2022 – 2024</b><div><h3>BTS in management support</h3><p>Two-year higher education diploma, obtained.</p></div></li>
-    <li><b>2021 – 2022</b><div><h3>BUT in computer science, Aix-en-Provence</h3><p>First year: programming basics, SQL, Python and networking.</p></div></li>
-    <li><b>2021</b><div><h3>STI2D baccalaureate</h3><p>Technology track, with honours (mention assez bien).</p></div></li>
-  </ol>
-  <p class="aside">Native French, fluent English. Driving licence (automatic).</p>
-</section>
+<!-- PROJETS -->
+<div class="section reveal" id="projets">
+  <span class="eyebrow">Work</span>
+  <h2 class="section-heading">My Java projects</h2>
+  <p class="section-intro">Two console applications, built class by class.</p>
+
+  <div class="case-study java-project reveal">
+    <div class="visual"><img src="https://images.unsplash.com/photo-1589303810329-9d9a374a63f7?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=860" srcset="https://images.unsplash.com/photo-1589303810329-9d9a374a63f7?auto=format&amp;fit=crop&amp;q=75&amp;w=550&amp;h=430 550w, https://images.unsplash.com/photo-1589303810329-9d9a374a63f7?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=860 1100w" sizes="(max-width:820px) 92vw, 550px" alt="A garage workshop with a vintage car" loading="lazy" width="1100" height="860"></div>
+    <div>
+      <h2>Garage</h2>
+      <span class="tagline">Console garage manager</span>
+      <p>An application to manage a garage of cars and motorbikes, with an interactive menu. I built it class by class to understand what each one is for.</p>
+      <ul class="feature-list">
+        <li><code>Demarrable</code> interface and abstract <code>Vehicule</code> class</li>
+        <li><code>Voiture</code> and <code>Moto</code> extend <code>Vehicule</code></li>
+        <li>Array of vehicles with a maximum capacity</li>
+      </ul>
+      <p class="tech"><span class="tech-label">Stack</span> Java · inheritance · polymorphism · Scanner</p>
+    </div>
+  </div>
+
+  <div class="case-study java-project flip reveal">
+    <div class="visual"><img src="https://images.unsplash.com/photo-1699500326846-76b21494ee8d?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=860" srcset="https://images.unsplash.com/photo-1699500326846-76b21494ee8d?auto=format&amp;fit=crop&amp;q=75&amp;w=550&amp;h=430 550w, https://images.unsplash.com/photo-1699500326846-76b21494ee8d?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=860 1100w" sizes="(max-width:820px) 92vw, 550px" alt="A knight in armour with his shield" loading="lazy" width="1100" height="860"></div>
+    <div>
+      <h2>RPG characters</h2>
+      <span class="tagline">Character creation and saving</span>
+      <p>You create characters, choose their class, and the program saves them to a file. It's the project where I combined the most concepts.</p>
+      <ul class="feature-list">
+        <li><code>Guerrier</code> (warrior) and <code>Mage</code> extend <code>Personnage</code></li>
+        <li>Enums for the character's class and state</li>
+        <li>Saving to a file with Java NIO</li>
+      </ul>
+      <p class="tech"><span class="tech-label">Stack</span> Java · enums · exceptions · Java NIO</p>
+      <span class="badge">In progress</span>
+    </div>
+  </div>
+  <p style="text-align:center; margin-top:28px;">
+    <a href="projets.html" class="btn-outline">See all my projects</a>
+  </p>
+</div>
+
+<!-- STACK -->
+<div class="section reveal">
+  <span class="eyebrow">Tech stack</span>
+  <div class="lang-grid">
+    <div class="lang-card" style="--fill:55%">
+      <div class="lang-top"><span class="lang-name">Java</span><span class="lang-level">Intermediate</span></div>
+      <div class="lang-bar"><div class="lang-bar-fill"></div></div>
+    </div>
+    <div class="lang-card" style="--fill:30%">
+      <div class="lang-top"><span class="lang-name">SQL</span><span class="lang-level">Basics</span></div>
+      <div class="lang-bar"><div class="lang-bar-fill"></div></div>
+    </div>
+    <div class="lang-card" style="--fill:75%">
+      <div class="lang-top"><span class="lang-name">HTML</span><span class="lang-level">Intermediate</span></div>
+      <div class="lang-bar"><div class="lang-bar-fill"></div></div>
+    </div>
+    <div class="lang-card" style="--fill:65%">
+      <div class="lang-top"><span class="lang-name">CSS</span><span class="lang-level">Intermediate</span></div>
+      <div class="lang-bar"><div class="lang-bar-fill"></div></div>
+    </div>
+  </div>
+  <div class="ai-tools-tag">
+    <div>
+      <strong>Tools</strong>
+      <span>GitHub, GitHub Copilot, ChatGPT and Claude daily to design, debug and learn faster. Microsoft Office suite.</span>
+    </div>
+  </div>
+  <p style="text-align:center; margin-top:22px;">
+    <a href="competences.html" class="btn-outline">See skills in detail</a>
+  </p>
+</div>
+
+<!-- PROFIL -->
+<div class="section reveal">
+  <span class="eyebrow">Profile</span>
+  <div class="card">
+    <h2>What I bring to a team</h2>
+    <p>Self-taught Java developer, I learned by building real projects rather than stacking tutorials. I work on a focused core — Java, SQL, HTML and CSS — and I'm specialising in Java back-end development. Alongside this, I've been a sales advisor at Fitness Park since 2023, where I learned to listen to customers and handle priorities and the unexpected.</p>
+    <div class="about-highlights">
+      <div class="highlight-item">
+        <span class="hicon">01</span>
+        <strong>Self-taught</strong>
+        <span>Everything I know in development, I learned on my own, project after project.</span>
+      </div>
+      <div class="highlight-item">
+        <span class="hicon">02</span>
+        <strong>Product-minded</strong>
+        <span>With BINÔME, I run a product end to end: idea, mockups, development and user testing.</span>
+      </div>
+      <div class="highlight-item">
+        <span class="hicon">03</span>
+        <strong>Calm under pressure</strong>
+        <span>Used to handling pressure and the unexpected in real situations, every day.</span>
+      </div>
+    </div>
+    <p class="about-objective">My goal: join a demanding, supportive team and grow into a Java back-end developer.</p>
+    <p class="about-hobbies">Outside of code: weight training, hiking, climbing and travel.</p>
+  </div>
+</div>
+
+<!-- CTA FINALE -->
+<div class="section reveal">
+  <div class="closing-cta">
+    <h2>Let's work together</h2>
+    <p>Permanent or fixed-term: I'm available quickly and ready to bring your team the same rigour I put into my projects.</p>
+    <div class="cta-row">
+      <a href="contact.html" class="btn">Contact me</a>
+      <a href="../cv.pdf" class="btn-outline">Download my CV</a>
+    </div>
+  </div>
+</div>
+
 </main>
 
-<footer class="end" id="contact">
-  <h2>Room for a motivated junior?</h2>
-  <p class="lead">I'm looking for a Java developer role, permanent or fixed-term, in Marseille. Write to me and I'll reply quickly.</p>
-  <p class="cta"><a class="btn" href="mailto:nourabdel345@gmail.com">nourabdel345@gmail.com</a> <a class="btn line" href="../cv.pdf">Read my CV (French)</a> <a class="btn line" href="https://github.com/abdesci">GitHub</a></p>
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="https://github.com/abdesci" target="_blank" rel="noopener">GitHub</a>
+    <a href="mailto:nourabdel345@gmail.com">Email</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p>&copy; <span id="year"></span> Siaci Abdennour</p>
+  <p class="credits">Photos: <a href="https://unsplash.com/photos/eTuO9BNtcPA" target="_blank" rel="noopener">smithers131</a>, <a href="https://unsplash.com/photos/D1W5QenBzlU" target="_blank" rel="noopener">charliedeets</a>, <a href="https://unsplash.com/photos/lWAzPslrano" target="_blank" rel="noopener">pavelkeyzik</a>, <a href="https://unsplash.com/photos/WzEQW7HxLZU" target="_blank" rel="noopener">maxniceman</a>, <a href="https://unsplash.com/photos/MAHdQu21rSM" target="_blank" rel="noopener">mattgyver</a>, <a href="https://unsplash.com/photos/DuHKoV44prg" target="_blank" rel="noopener">ffstop</a>, <a href="https://unsplash.com/photos/EH9f0TI5wco" target="_blank" rel="noopener">jcgellidon</a>, <a href="https://unsplash.com/photos/_9owOX5iSiA" target="_blank" rel="noopener">cricri13340</a> on Unsplash</p>
 </footer>
+
 <script src="../script.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

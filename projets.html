@@ -2,9 +2,144 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>Abdennour Siaci</title>
-<meta http-equiv="refresh" content="0; url=./#projets">
-<link rel="canonical" href="https://abdesci.github.io/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets — Siaci Abdennour, Développeur Java</title>
+<meta name="description" content="Projets Java de Siaci Abdennour : Garage et Personnages RPG, et l'application BINÔME.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://abdesci.github.io/projets.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body><p><a href="./#projets">Portfolio</a></p></body>
+
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<nav class="nav" aria-label="Navigation principale">
+  <div class="nav-links">
+    <a href="index.html">Accueil</a>
+    <a href="experiences.html">Expériences</a>
+    <a href="formations.html">Formations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="projets.html" aria-current="page">Projets</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <div class="lang-switch">
+    <span class="active">FR</span>
+    <a href="en/projets.html">EN</a>
+  </div>
+</nav>
+
+<main id="main" class="container">
+
+<span class="eyebrow">Réalisations</span>
+<h1 class="page-title">Projets</h1>
+<div class="divider" style="margin-bottom:50px;"></div>
+
+<!-- PROJETS JAVA -->
+  <div class="case-study java-project reveal">
+    <div class="visual"><img src="https://images.unsplash.com/photo-1589303810329-9d9a374a63f7?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=860" srcset="https://images.unsplash.com/photo-1589303810329-9d9a374a63f7?auto=format&amp;fit=crop&amp;q=75&amp;w=550&amp;h=430 550w, https://images.unsplash.com/photo-1589303810329-9d9a374a63f7?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=860 1100w" sizes="(max-width:820px) 92vw, 550px" alt="Un atelier de garage avec une voiture ancienne" loading="lazy" width="1100" height="860"></div>
+    <div>
+      <h2>Garage</h2>
+      <span class="tagline">Gestion d'un garage en console</span>
+      <p>Une application pour gérer un garage de voitures et de motos, avec un menu interactif. Je l'ai construite classe par classe pour comprendre à quoi sert chacune.</p>
+      <ul class="feature-list">
+        <li>Interface <code>Demarrable</code> et classe abstraite <code>Vehicule</code></li>
+        <li><code>Voiture</code> et <code>Moto</code> héritent de <code>Vehicule</code></li>
+        <li>Tableau de véhicules avec une capacité maximale</li>
+      </ul>
+      <p class="tech"><span class="tech-label">Stack</span> Java · héritage · polymorphisme · Scanner</p>
+    </div>
+  </div>
+
+  <div class="case-study java-project flip reveal">
+    <div class="visual"><img src="https://images.unsplash.com/photo-1699500326846-76b21494ee8d?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=860" srcset="https://images.unsplash.com/photo-1699500326846-76b21494ee8d?auto=format&amp;fit=crop&amp;q=75&amp;w=550&amp;h=430 550w, https://images.unsplash.com/photo-1699500326846-76b21494ee8d?auto=format&amp;fit=crop&amp;q=75&amp;w=1100&amp;h=860 1100w" sizes="(max-width:820px) 92vw, 550px" alt="Un chevalier en armure avec son bouclier" loading="lazy" width="1100" height="860"></div>
+    <div>
+      <h2>Personnages RPG</h2>
+      <span class="tagline">Création et sauvegarde de personnages</span>
+      <p>On crée ses personnages, on choisit leur classe, et le programme les enregistre dans un fichier. C'est le projet où j'ai réuni le plus de notions.</p>
+      <ul class="feature-list">
+        <li><code>Guerrier</code> et <code>Mage</code> héritent de <code>Personnage</code></li>
+        <li>Enums pour la classe et l'état du personnage</li>
+        <li>Sauvegarde dans un fichier avec Java NIO</li>
+      </ul>
+      <p class="tech"><span class="tech-label">Stack</span> Java · enums · exceptions · Java NIO</p>
+      <span class="badge">En cours</span>
+    </div>
+  </div>
+
+<h2 class="other-title">À côté de Java</h2>
+
+<!-- BINOME - PROJET PHARE -->
+<div class="case-study reveal binome-block">
+  <div class="visual binome-shots">
+      <figure class="phone phone-side phone-left"><img src="images/binome/chat.webp" alt="Conversation entre deux partenaires d'entraînement" width="600" height="1298" loading="lazy"></figure>
+      <figure class="phone phone-main"><img src="images/binome/feed.webp" alt="Fil de BINÔME : une séance proposée à swiper" width="600" height="1298" loading="lazy"></figure>
+      <figure class="phone phone-side phone-right"><img src="images/binome/diete.webp" alt="Suivi diététique avec objectifs caloriques et macros" width="600" height="1298" loading="lazy"></figure>
+      <p class="shots-caption">Captures de l'application, avec des données de démonstration</p>
+    </div>
+  <div>
+    <div class="brand-row">
+      <svg class="brand-logo" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo BINÔME">
+        <circle cx="60" cy="60" r="58" fill="#0a0a0c"/>
+        <circle cx="60" cy="60" r="58" fill="none" stroke="#c6ff3b" stroke-width="2"/>
+        <circle cx="44" cy="60" r="28" fill="none" stroke="#c6ff3b" stroke-width="4"/>
+        <circle cx="76" cy="60" r="28" fill="none" stroke="#eaffb0" stroke-width="4"/>
+        <rect x="53" y="55" width="14" height="10" rx="2" fill="#c6ff3b"/>
+        <rect x="46" y="52" width="6" height="16" rx="2" fill="#c6ff3b"/>
+        <rect x="68" y="52" width="6" height="16" rx="2" fill="#c6ff3b"/>
+      </svg>
+      <h2 style="margin-bottom:0;">BINÔME</h2>
+    </div>
+    <span class="tagline">Application de mise en relation pour trouver un partenaire d'entraînement</span>
+    <p>
+      Une application que je conçois et développe seul : chaque utilisateur swipe des séances plutôt que des profils — à droite pour matcher un créneau, à gauche pour passer. Niveaux calculés à partir des performances réelles (reps, kilos, mouvements SBD), messagerie complète entre partenaires matchés, et un module diète en freemium.
+    </p>
+    <div class="stat-chips">
+      <span class="chip">Concept testé sur le terrain</span>
+      <span class="chip">Retours utilisateurs positifs</span>
+      <span class="chip">Lancement via Fitness Park</span>
+    </div>
+    <span class="beta-badge"><span class="dot"></span> Beta bientôt disponible</span>
+    <ul class="feature-list">
+      <li>Swipe de séances façon Tinder, avec système de match</li>
+      <li>Profil détaillé : performances, niveaux, disponibilités</li>
+      <li>Messagerie complète entre partenaires matchés</li>
+      <li>Diète avec estimation par IA, en freemium (4,99€/mois)</li>
+      <li>Amis, stories 24h, notifications de rappel de séance</li>
+    </ul>
+    <p class="tech" style="margin-top:16px;">Statut : en développement actif, itéré en continu</p>
+  </div>
+</div>
+
+<div class="section reveal page-cta">
+  <div class="closing-cta">
+    <h2>Mon profil vous intéresse&nbsp;?</h2>
+    <p>Je suis disponible rapidement pour un poste de développeur Java junior, en CDI ou en CDD. Parlons-en.</p>
+    <div class="cta-row">
+      <a href="contact.html" class="btn">Me contacter</a>
+      <a href="cv.pdf" class="btn-outline">Télécharger le CV</a>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="https://github.com/abdesci" target="_blank" rel="noopener">GitHub</a>
+    <a href="mailto:nourabdel345@gmail.com">Email</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p>&copy; <span id="year"></span> Siaci Abdennour</p>
+  <p class="credits">Photos&nbsp;: <a href="https://unsplash.com/photos/eTuO9BNtcPA" target="_blank" rel="noopener">smithers131</a>, <a href="https://unsplash.com/photos/D1W5QenBzlU" target="_blank" rel="noopener">charliedeets</a>, <a href="https://unsplash.com/photos/lWAzPslrano" target="_blank" rel="noopener">pavelkeyzik</a>, <a href="https://unsplash.com/photos/WzEQW7HxLZU" target="_blank" rel="noopener">maxniceman</a>, <a href="https://unsplash.com/photos/MAHdQu21rSM" target="_blank" rel="noopener">mattgyver</a>, <a href="https://unsplash.com/photos/DuHKoV44prg" target="_blank" rel="noopener">ffstop</a>, <a href="https://unsplash.com/photos/EH9f0TI5wco" target="_blank" rel="noopener">jcgellidon</a>, <a href="https://unsplash.com/photos/_9owOX5iSiA" target="_blank" rel="noopener">cricri13340</a> sur Unsplash</p>
+</footer>
+
+<script src="script.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
 </html>
